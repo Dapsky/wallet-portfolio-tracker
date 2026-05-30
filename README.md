@@ -130,3 +130,7 @@ MIT — see [LICENSE](LICENSE) for details.
 
 This tool is for **informational purposes only**. Always verify balances
 directly on-chain before making financial decisions.
+
+## Changelog
+
+- v1.0.0: Initial release with core features
